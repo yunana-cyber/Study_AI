@@ -1,13 +1,13 @@
-# UX事例リサーチレポート: 2026-12-07
+# UX事例リサーチレポート: 2026-12-08
 
 ## 海外の最新UX事例と多角的分析
 
-### 1. UI、UE、UX到底有什么区别？ - 知乎
+### 1. What Does a UX Designer Do? Key Responsibilities and Skills
 **【概要要約】**
-May 12, 2022 · UE/UX的全称是User Experience，也就是用户体验，就是我们在使用一款产品或系统之前、使用期间和使用之后的全 …Read more...
+Feb 17, 2026 · Learn what user experience (UX) design entails, the essential skills needed, and the tasks of a UX designer. This …Read more...
 
 **【AI視点の分析コメント】**
-- **中小企業診断士（経営戦略）の視点:** この事例は、UI、UE、UX到底有什么区别？ - 知に関する市場の先行優位性を確保するための重要な戦略的ステップです。
+- **中小企業診断士（経営戦略）の視点:** この事例は、What Does a UX Desigに関する市場の先行優位性を確保するための重要な戦略的ステップです。
 - **薬膳士（健康・食）の視点:** 最新技術と人間の調和を図るこのアプローチは、心身のバランスを整える『天人合一』のUX版と言えます。
 
 ---
@@ -22,12 +22,12 @@ User experience (UX) is how a user interacts with and experiences a product, sys
 
 ---
 
-### 3. UX - Wikipedia
+### 3. What is user experience (UX)? - IBM
 **【概要要約】**
-This disambiguation page lists articles associated with the title UX. If an internal link incorrectly led you here, you may wish to …Read more...
+User experience, often shortened to UX, refers to the overall experience a user has when interacting with a product, system, or service....
 
 **【AI視点の分析コメント】**
-- **中小企業診断士（経営戦略）の視点:** この事例は、UX - Wikipediaに関する市場の先行優位性を確保するための重要な戦略的ステップです。
+- **中小企業診断士（経営戦略）の視点:** この事例は、What is user experieに関する市場の先行優位性を確保するための重要な戦略的ステップです。
 - **薬膳士（健康・食）の視点:** 最新技術と人間の調和を図るこのアプローチは、心身のバランスを整える『天人合一』のUX版と言えます。
 
 ---
